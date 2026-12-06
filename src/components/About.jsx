@@ -13,6 +13,9 @@ const About = () => {
                     <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
                         {t.about.description}
                     </p>
+                    <h1>
+                        welcom
+                    </h1>
                 </div>
             </div>
         </section>
