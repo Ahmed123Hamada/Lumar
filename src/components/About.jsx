@@ -14,6 +14,7 @@ const About = () => {
                         {t.about.description}
                     </p>
                     <h1>
+                    
                         welcom
                     </h1>
                 </div>
